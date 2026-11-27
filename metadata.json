@@ -1,0 +1,6 @@
+{
+  "name": "ARPA — International Organization",
+  "description": "ARPA is an organization committed to creating meaningful positive change through community engagement, collaboration and sustainable initiatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

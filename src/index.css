@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", "Hind Siliguri", "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", "Manrope", "Noto Sans Bengali", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Noto Sans Bengali", ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest: #244B3C;
+  --color-charcoal: #202923;
+  --color-off-white: #FAFAF7;
+  --color-sage: #E9EEE8;
+  --color-warm-grey: #F1F0EB;
+  --color-muted-green: #82998A;
+  --color-border-light: #E5E7E3;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    font-family: var(--font-sans);
+    color: #202923;
+    background-color: #FAFAF7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[lang="bn"] {
+    --font-display: "Hind Siliguri", "Noto Sans Bengali", "Manrope", ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "Noto Sans Bengali", "Hind Siliguri", "Inter", ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FAFAF7;
+    color: #202923;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  html[lang="bn"] h1,
+  html[lang="bn"] h2,
+  html[lang="bn"] h3,
+  html[lang="bn"] h4,
+  html[lang="bn"] h5,
+  html[lang="bn"] h6 {
+    letter-spacing: 0;
+    line-height: 1.32;
+  }
+
+  html[lang="bn"] p,
+  html[lang="bn"] li {
+    line-height: 1.82;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
